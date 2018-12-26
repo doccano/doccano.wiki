@@ -54,7 +54,7 @@ Right now, your local master branch, origin master branch (forked repo in GitHub
 Usually, we use a new branch for feature development or bug fix, like 'feature/auto_label', 'bug/annotation. For example, we want to implement the JSON export feature, so we name a new branch as `feature/json_export`.
 
 ```
-git checkout -b `feature/json_export`
+git checkout -b 'feature/json_export'
 ```
 
 You should make all your commit in this branch. Remember I told you to make a copy? Here you can use the copied code in the development. 
