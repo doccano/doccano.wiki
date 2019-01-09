@@ -1,6 +1,6 @@
 Welcome to the doccano wiki!
 
-If you can not annotate text and the error message shows below message.
+If you can not annotate text and the error message shows below.
 
 ```sqlite3.OperationalError: no such table: main.server_label__old```
 
