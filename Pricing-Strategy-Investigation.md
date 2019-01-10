@@ -5,7 +5,7 @@
 * For consumer products dealing with hobbies (i.e., products that aren't going to make or save someone money), you're going to have a tough time charging more than $29 fixed-price or $14/month.
 * For consumer products that will make or save someone a tangible amount of money you're going to top out around $49 or $19/month.
 * For small businesses you're going to top out around $400 or $99/month unless you solve a serious pain.
-* For larger businesses your top end will be around $1,00037 or $199/month unless you solve a serious pain.
+* For larger businesses your top end will be around $1,000 or $199/month unless you solve a serious pain.
 
 ## Typical Pricing Structure for different Product Types (page: 101~104)
 
@@ -13,7 +13,7 @@ As for the benefits and downside for each product type, you can find in the book
 
 ### Type #1 - Hosted Web Applications
 
-These days hosted web applications are called Software as a Service applications (SaaS)
+These days hosted web applications are called Software as a Service application (SaaS)
 
 * Pricing Structure
     * Typically a monthly or annual recurring fee
@@ -25,7 +25,7 @@ These days hosted web applications are called Software as a Service applications
 
 Downloadable web applications serve a single purpose: to allow customers to use your web application but never lose control of their data.
 
-Downloadable web applications need to be installed only by someone with a moderate level of technical competence. This restriction eliminates 99.9% of the people in the world. 😂
+Downloadable web applications need to be installed only by someone with a moderate level of technical competence. This restriction eliminates 99.9% of the people in the world. 
 
 * Pricing Structure
     * One-time fee, but can include an annual support fee, typically around 20% of the purchase price
