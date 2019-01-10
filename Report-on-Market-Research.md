@@ -11,17 +11,17 @@ There are following text annotation tools:
 | -------------------------| ------------ | -------| ---------------------- | --------- |
 | Named Entity Recognition | ○            | ○      | ○                      | ○         |
 | Part of Speech           | ○            | ○      | ○                      | ○         |
-| Relation                 | △(auto only) | ○      |                        | ×         |
+| Relation                 | △(auto only) | ○      |                        |           |
 | Text Classification      | △(auto only) | ○      | ○(multi label support) | ○         |
-| Summerization            | ×            | ×      | ×                      | ○         |
-| Dictionary               | ×            | ○      |                        |           |
-| Image Recognition        | ○            | ×      |                        | ○         |
-| Object Detection         | △(auto only) | ×      |                        | ○         |
-| Image Segmentation       | △(auto only) | ×      |                        | ○         |
-| Single Choice(text)      | ○            | ×      |                        |           |
-| Multiple Choice(Image)   | ○            | ×      |                        |           |
-| AB Testing               | ○            | ×      |                        |           |
-| Diff                     | ○            | ×      |                        |           |
+| Summerization            |              |        |                        | ○         |
+| Dictionary               |              | ○      |                        |           |
+| Image Recognition        | ○            |        |                        | ○         |
+| Object Detection         | △(auto only) |        |                        | ○         |
+| Image Segmentation       | △(auto only) |        |                        | ○         |
+| Single Choice(text)      | ○            |        |                        |           |
+| Multiple Choice(Image)   | ○            |        |                        |           |
+| AB Testing               | ○            |        |                        |           |
+| Diff                     | ○            |        |                        |           |
 | Video Classification     |              |        |                        | ○         |
 | Video Segmentation       |              |        |                        | ○         |
 
@@ -30,7 +30,7 @@ There are following text annotation tools:
 | -------------------------| ------------ | ---------------------| ----------------------- | --------- |
 | Active Learning          | ○            |                      |                         |           |
 | Auto Labeling            |              | ○                    | ○                       |           |
-| Model Training           | ○            | △(for auto labeling) | △(for auto labeling)    | ×         |
+| Model Training           | ○            | △(for auto labeling) | △(for auto labeling)    |           |
 | API Access               | ○            | ○                    | ○                       | ○         |
 
 # Price and other
