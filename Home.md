@@ -1,9 +1,9 @@
 Welcome to the doccano wiki!
 
-If you can not annotate text and the error message shows below.
+If you are looking for some help, please have a look at below documents.
+* [A Tutorial For Sequence Labeling Project](https://github.com/chakki-works/doccano/wiki/A-Tutorial-For-Sequence-Labeling-Project)
+* [Export File Formats](https://github.com/chakki-works/doccano/wiki/Export-File-Formats)
+* [How to Contribute to doccano Project](https://github.com/chakki-works/doccano/wiki/How-to-Contribute-to-Doccano-Project)
 
-```sqlite3.OperationalError: no such table: main.server_label__old```
-
-You can solve this problem by degrading SQLite to 3.25.3.
-
-[51#issuecomment](https://github.com/chakki-works/doccano/issues/51#issuecomment-449839533)
+You also can find a comparison report for annotation tools.
+* [Report on Market Research](https://github.com/chakki-works/doccano/wiki/Report-on-Market-Research)
