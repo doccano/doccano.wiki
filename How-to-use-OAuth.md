@@ -3,7 +3,7 @@ This document aims to instruct how to setup OAuth for doccano. doccano now suppo
 
 ## Create OAuth App
 
-1. In the upper-right corner of any page, click your profile photo, then click **Settings**.
+1. In the upper-right corner of GitHub, click your profile photo, then click **Settings**.
 2. In the left sidebar, click **Developer settings**.
 3. In the left sidebar, click **OAuth Apps**.
 4. Click **New OAuth App**.
