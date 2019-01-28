@@ -30,3 +30,7 @@ export OAUTH_GITHUB_SECRET=YOUR_CLIENT_SECRET
 ```bash
 python manage.py runserver
 ```
+
+Go to login page:
+
+![image](https://user-images.githubusercontent.com/6737785/51812454-e7edd980-22f4-11e9-80c6-2f18fbc49108.png)
