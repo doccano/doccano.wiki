@@ -1,6 +1,6 @@
 This wiki describes the source code structure of doccano, which let the developer understand doccano quickly. 
 
-Doccano is a web application based on Django and Django REST framework for the backend. As for the front side, it makes use of Django template, Bulma, and Vue.
+Doccano is a web application based on `Django` and `Django REST Framework` for the backend. As for the front side, it makes use of `Django template` for HTML, `Bulma` for CSS, and `Vue` for JS.
 
 ```
 ├── app # Django project
