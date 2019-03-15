@@ -1,3 +1,33 @@
+TODO: Standardization about import and export file formats
+
+## Import File Format
+
+
+### Unlabeled Dataset
+
+Doccano support `tex`, `csv`, and `json` extentions as long as each sentence/document is in one line.
+
+
+As for the JSON format, there should be a `text` key.
+
+```
+{"text": "EU rejects German call to boycott British lamb."}
+{"text": "President Obama is speaking at the White House."}
+{"text": "He lives in Newark, Ohio."}
+...
+```
+
+### Labeled Dataset
+
+Task x format is as follows:
+
+|   |  Plain | CSV  | JSON  | CoNLL  |
+|---|---|---|---|---|
+| Text Classification  | ○  | ○(single label)  | ○  | X  |
+| Sequence Labeling  | ○  | X  | ○  | ○  |
+| Seq2seq  | ○  | ○  | ○  | X  |
+
+
 ## Export File Format
 
 We support exporting data as CSV format or JSON format. You can find detail description about these output format for different tasks. 
