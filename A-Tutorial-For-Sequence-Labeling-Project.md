@@ -17,9 +17,10 @@ We need to create a new project for this task. Logging in with the superuser acc
 
 ![projects](https://ws1.sinaimg.cn/large/006tNbRwgy1fyjvywsmy4j31ky0s4qbb.jpg)
 
-To create your project, make sure you’re in the project list page and click `Create Project` button. As for this tutorial, we name the project as `sequence labeling for books`, write some description, choose sequence labeling project type and select the user we created.
+To create your project, make sure you’re in the project list page and click `Create Project` button. As for this tutorial, we name the project as `sequence labeling for books`, write some description, choose the sequence labeling task type.
 
-![tutorial_create_project](https://ws4.sinaimg.cn/large/006tNbRwgy1fyjw0hcu3nj30hj0dpaa2.jpg)
+![](https://ws4.sinaimg.cn/large/006tKfTcgy1g17za20fv8j30hj0d8gll.jpg)
+
 
 ### Import Data
 
