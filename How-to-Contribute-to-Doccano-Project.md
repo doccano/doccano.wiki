@@ -2,6 +2,11 @@
 
 In order to follow a good GitHub collaboration workflow, there are some tips might be helpful.
 
+## Build a development environment of doccano 
+
+Please read this issue [#149](https://github.com/chakki-works/doccano/issues/149) first.
+
+
 ## Update to latest doccano
 
 Run the following command to get the latest version of doccano. 
