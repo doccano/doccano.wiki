@@ -1,5 +1,5 @@
 - **This is just a research wiki, not mean doccano will follow this convention.**
-- **Right there are two roles in annotation process with doccano: Administrator and Annotator**
+- **Right now there are two roles in annotation process with doccano: Administrator and Annotator**
 
 
 # What roles do data annotations need in engineering management
