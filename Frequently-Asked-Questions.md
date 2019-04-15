@@ -5,26 +5,28 @@ Following list is ordered by from easy to hard. If you are not familiar with Pyt
 1. [One click deployment to Cloud Service.](https://github.com/chakki-works/doccano#deployment)
    * Only you have to do is create an account. Especially [Heroku](https://www.heroku.com/home) does not require your credit card (if free plan).
 2. [Use Docker](https://docs.docker.com/install/)
-   * Docker doesn't bother you by the difference of OS, Python version, etc. Because an environment for application is packed as a container.
-   * `docker pull chakkiworks/doccano`
-   * `docker run -d --name doccano -p 8000:80 chakkiworks/doccano`
-   * `docker exec doccano tools/create-admin.sh "admin" "admin@example.com" "password"`
+   * Docker doesn't bother you by the OS, Python version, etc problems. Because an environment for application is packed as a container.
+   * Get doccano's image: `docker pull chakkiworks/doccano`
+   * Create & Run doccano container: `docker run -d --name doccano -p 8000:80 chakkiworks/doccano`
+   * Create a user: `docker exec doccano tools/create-admin.sh "admin" "admin@example.com" "password"`
+   * Stop container: `docker stop doccano`
+   * Re-Launch doccano: `docker start doccano`
 3. Install from source
    * **I want to remember you that this is the hardest setup way. You have to install Python/Node.js and type many commands.**
    * [Install Python](https://www.python.org/downloads/)
    * [Install Node.js](https://nodejs.org/en/download/)
-   * create environment: `virtualenv venv`
-   * activate environment: `source venv/bin/activate`
-   * get doccano source code: `git clone https://github.com/chakki-works/doccano.git`
-   * move to doccano folder: `cd doccano`
-   * install required packages: `pip install -r requirements.txt`
-   * move server directory: `cd app/server`
-   * build frontend source code: `npm install`
-   * build frontend source code: `npm run build`
-   * back to server directory: `cd ../`
-   * setup doccano: `python manage.py migrate`
-   * create user: `python manage.py createsuperuser`
-   * run doccaono: `python manage.py runserver`
+   * Get the source code of doccano: `git clone https://github.com/chakki-works/doccano.git`
+   * Move to doccano directory: `cd doccano`
+   * Create environment for doccano: `virtualenv venv`
+   * Activate environment: `source venv/bin/activate`
+   * Install required packages: `pip install -r requirements.txt`
+   * Move server directory: `cd app/server`
+   * Build frontend library: `npm install`
+   * Build frontend source code: `npm run build`
+   * Back to server directory: `cd ../`
+   * Initialize doccano: `python manage.py migrate`
+   * Create user: `python manage.py createsuperuser`
+   * Run doccano: `python manage.py runserver`
 
 
 ## I can't upload my data.
