@@ -9,8 +9,8 @@ Following list is ordered by from easy to hard. If you are not familiar with Pyt
    * Get doccano's image: `docker pull chakkiworks/doccano`
    * Create & Run doccano container: `docker run -d --name doccano -p 8000:80 chakkiworks/doccano`
    * Create a user: `docker exec doccano tools/create-admin.sh "admin" "admin@example.com" "password"`
-   * Stop container: `docker stop doccano`
-   * Re-Launch doccano: `docker start doccano`
+   * Stop doccano container: `docker stop doccano`
+   * Re-Launch doccano container: `docker start doccano`
 3. Install from source
    * **I want to remember you that this is the hardest setup way. You have to install Python/Node.js and type many commands.**
    * [Install Python](https://www.python.org/downloads/)
@@ -27,7 +27,8 @@ Following list is ordered by from easy to hard. If you are not familiar with Pyt
    * Initialize doccano: `python manage.py migrate`
    * Create user: `python manage.py createsuperuser`
    * Run doccano: `python manage.py runserver`
-
+   * Stop doccano: Ctrl+C
+   * Re-Launch doccano: `python manage.py runserver` (Confirm you are at `app/server` directory and environment is active).
 
 ## I can't upload my data.
 
