@@ -14,9 +14,9 @@ Task x format is as follows:
 
 `import.json`
 ```
-{"text": "Terrible customer service.", "labels": ["negative"]}
-{"text": "Really great transaction.", "labels": ["positive"]}
-{"text": "Great price.", "labels": ["positive"]}
+{"text": "Terrible customer service.", "labels": ["negative"], "meta": {"wikiPageID": 1}}
+{"text": "Really great transaction.", "labels": ["positive"], "meta": {"wikiPageID": 2}}
+{"text": "Great price.", "labels": ["positive"], "meta": {"wikiPageID": 3}}
 ...
 ```
 
