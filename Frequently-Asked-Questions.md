@@ -49,3 +49,7 @@ Please check the following list.
 - Lack of field: Data file should not contain blank field.
 
 **You don't need your real & all data to validate file format. The picked data & masked data is suitable if your data is large or secret.**
+
+## I want to add annotators.
+
+* You can create other annotators by [Django Admin site](https://djangobook.com/django-admin-site/).
