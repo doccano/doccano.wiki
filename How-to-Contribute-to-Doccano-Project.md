@@ -6,7 +6,6 @@ In order to follow a good GitHub collaboration workflow, there are some tips mig
 
 Please read this issue [#149](https://github.com/chakki-works/doccano/issues/149) first.
 
-
 ## Update to latest doccano
 
 Run the following command to get the latest version of doccano. 
@@ -82,6 +81,6 @@ Then make a PR in the GitHub page you forked. Below is not command, just for dem
 BrambleXu wants to merge 5 commits into chakki-works:master from BrambleXu:feature/json_export
 ```
 
-You can write some descriptions in the comment for this PR. 
+You can write some descriptions in the comment for this PR. This [Git Commit Message Style Guide](http://udacity.github.io/git-styleguide/?utm_source=wanqu.co&utm_campaign=Wanqu+Daily&utm_medium=website) might be helpful.
 
 If you have any questions feel free to ask us. 
