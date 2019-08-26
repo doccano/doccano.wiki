@@ -55,3 +55,5 @@ Please check the following list.
 * You can create other annotators by [Django Admin site](https://djangobook.com/django-admin-site/).
   * your/doccano/site/admin
   * Add User from Admin page ![add_user](images/faq/add_user.png)
+  * Select your project ![select_project](images/faq/projects.png)
+  * Edit your project setting ![select_project](images/faq/project_setting.png)
