@@ -53,3 +53,5 @@ Please check the following list.
 ## I want to add annotators.
 
 * You can create other annotators by [Django Admin site](https://djangobook.com/django-admin-site/).
+  * your/doccano/site/admin
+
