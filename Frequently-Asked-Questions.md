@@ -54,4 +54,4 @@ Please check the following list.
 
 * You can create other annotators by [Django Admin site](https://djangobook.com/django-admin-site/).
   * your/doccano/site/admin
-
+  * ![add_user](images/faq/add_user.png)
