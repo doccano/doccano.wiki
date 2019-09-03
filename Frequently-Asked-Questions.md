@@ -45,10 +45,17 @@ Please check the following list.
   - You can use [JSONLint](https://jsonlint.com/) or some other tool (when JSONL, pick one data and check it).
 - When you are using CSV: Confirm CSV data is valid.
   - You can use Excel or some tools that have import CSV feature. 
+- When you are using CoNLL
+  - Confirm format is IOB2.
+  - Confirm token and tag is separated by tab (not space).
+  - Confirm each sentence is separated by a blank line.
+- When you are using CoNLL: Confirm CoNLL data is valid.
 - Lack of line: Data file should not contain blank line.
 - Lack of field: Data file should not contain blank field.
 
-**You don't need your real & all data to validate file format. The picked data & masked data is suitable if your data is large or secret.**
+Especially when sequence labeling task.
+
+- Confirm label spans are not overwrapping.
 
 ## I want to add annotators.
 
