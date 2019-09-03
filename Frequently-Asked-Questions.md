@@ -47,7 +47,7 @@ Please check the following list.
   - You can use Excel or some tools that have import CSV feature. 
 - When you are using CoNLL
   - Confirm format is IOB2.
-  - Confirm token and tag is separated by tab (not space).
+  - Confirm token and tag is separated by tab or 2 space.
   - Confirm each sentence is separated by a blank line.
 - When you are using CoNLL: Confirm CoNLL data is valid.
 - Lack of line: Data file should not contain blank line.
