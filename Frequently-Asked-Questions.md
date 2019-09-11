@@ -56,6 +56,8 @@ Especially when sequence labeling task.
 
 - Confirm label spans are not overwrapping.
 
+If you want to include line break in your dataset, please use the hack that replace line break to `\n`.
+
 ## I want to add annotators.
 
 * You can create other annotators by [Django Admin site](https://djangobook.com/django-admin-site/).
