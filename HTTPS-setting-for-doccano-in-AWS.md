@@ -7,6 +7,9 @@
 4. Create ELB
 5. Create A record in Route 53
 
+**Attention: change AMI ID based on your region**
+
+The AWS one-click deployment assumes the user is in the region us-east-1. If you are in another region, you can modify the [awsdeploy.yml](https://github.com/chakki-works/doccano/blob/master/awsdeploy.yml). You should replace the AMI id with the new AMI id in your region.
 
 
 # Create hosted zone in Route 53  
