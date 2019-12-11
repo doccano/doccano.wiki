@@ -24,14 +24,15 @@ Following list is ordered by from easy to hard. If you are not familiar with Pyt
    * Create environment for doccano: `virtualenv venv`
    * Activate environment: `source venv/bin/activate`
    * Install required packages: `pip install -r requirements.txt`
-   * Move server directory: `cd app/server`
+   * Move frontend directory: `cd frontend`
    * Build frontend library: `npm install`
    * Build frontend source code: `npm run build`
-   * Back to server directory: `cd ../`
+   * Back to repository root: `cd ../`
+   * Move backend directory: `cd app`
    * Initialize doccano: `python manage.py migrate`
    * Create user: `python manage.py createsuperuser`
    * Run doccano: `python manage.py runserver`
-   * Stop doccano: Ctrl+C
+   * When you want to stop doccano: Ctrl+C
    * Re-Launch doccano: `python manage.py runserver` (Confirm you are at `app/server` directory and environment is active).
 
 ## I can't upload my data.
