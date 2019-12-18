@@ -11,7 +11,7 @@ Following list is ordered by from easy to hard. If you are not familiar with Pyt
 2. [Use Docker](https://docs.docker.com/install/)
    * Docker doesn't bother you by the OS, Python version, etc problems. Because an environment for application is packed as a container.
    * Get doccano's image: `docker pull chakkiworks/doccano`
-   * Create & Run doccano container: `docker run -d --name doccano -p 8000:80 chakkiworks/doccano`
+   * Create & Run doccano container: `docker run -d --name doccano -p 80:8000 chakkiworks/doccano`
    * Create a user: `docker exec doccano tools/create-admin.sh "admin" "admin@example.com" "password"`
    * Stop doccano container: `docker stop doccano`
    * Re-Launch doccano container: `docker start doccano`
